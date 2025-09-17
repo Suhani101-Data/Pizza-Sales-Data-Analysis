@@ -22,7 +22,7 @@ Key Highlights:
 
 ---
 
-## 🛠 Tools Used
+## Tools Used
 - **SQL** → Data cleaning, transformation, and KPI calculations  
 - **Excel** → Interactive dashboard with charts and pivot tables  
 
